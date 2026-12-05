@@ -9,6 +9,6 @@
     "freeze-fixtures": "bun scripts/freeze-fixtures.ts"
   },
   "dependencies": {
-    "@levischuck/tiny-cbor": "0.3.6"
+    "@levischuck/tiny-cbor": "0.4.2"
   }
 }
