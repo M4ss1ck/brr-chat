@@ -3,7 +3,7 @@
 # (ADR 0022). Base images are pinned by digest; Dependabot proposes bumps. The Bun tag
 # below must match .bun-version, which apps/server/test/container.test.ts enforces.
 
-FROM oven/bun:1.4.0@sha256:5ff609364c049b54eb0ff560ec96319729a972078ef2c755d758f0c6ef89c2d6 AS build
+FROM oven/bun:1.5.0@sha256:01967713f1169462f5d7a800801b3371a1061262bb44b9425a9049cee5d8eed8 AS build
 WORKDIR /src
 
 # Manifests first, so a source-only change reuses the dependency layer.
